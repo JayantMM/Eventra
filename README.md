@@ -262,7 +262,7 @@ Original AI conversation exports will be maintained in the `prompts/` directory 
 
 **Jayant Mohan Moger**
 
-GitHub: https://github.com/JayantMM
+GitHub: https://github.com/JayantMM/Eventra
 
 ---
 
