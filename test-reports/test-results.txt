@@ -1,0 +1,22 @@
+EVENTRA - AUTOMATED TEST REPORT
+Date: 12 December 2026
+
+BACKEND
+Framework: FastAPI
+Tests Passed: 59
+Tests Failed: 0
+Result: PASSED
+
+FRONTEND
+Framework: React + Vitest
+Test Files Passed: 11
+Tests Passed: 34
+Tests Failed: 0
+Result: PASSED
+
+TOTAL
+Tests Passed: 93
+Tests Failed: 0
+Overall Result: PASSED
+
+Note: Backend reported one Starlette deprecation warning.
